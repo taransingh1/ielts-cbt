@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IELTS Practice Test</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Word file reader -->
+<script src="https://unpkg.com/mammoth/mammoth.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div class="header">
+
+        <h2>IELTS Mock Test</h2>
+        
+        <div class="timer-center">
+        ⏱ <span id="timer">60:00</span>
+        </div>
+        
+        <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset</button>
+        </div>
+        
+        </div>
+
+<div class="container">
+
+<!-- LEFT PANEL -->
+<div class="left" id="leftPane">
+
+<h3>Upload Word Passage</h3>
+<input type="file" id="wordFile" accept=".docx">
+
+<h3>Reading Passage</h3>
+<div id="passage" class="editable">
+Paste or upload your passage here...
+</div>
+
+</div>
+
+<!-- DRAG BAR -->
+<div id="dragBar"></div>
+
+<!-- RIGHT PANEL -->
+<div class="right" id="rightPane">
+<h3>Questions</h3>
+<div id="questionBox"></div>
+
+<script src="https://unpkg.com/mammoth/mammoth.browser.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

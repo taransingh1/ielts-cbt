@@ -1,0 +1,118 @@
+body{
+    margin:0;
+    font-family:Arial;
+    }
+    
+    .header{
+    background:#2e7d32;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    }
+    
+    .container{
+    display:flex;
+    height:90vh;
+    }
+    
+    .left,.right{
+    padding:20px;
+    overflow:auto;
+    }
+    
+    .left{
+    width:50%;
+    border-right:1px solid #ddd;
+    }
+    
+    .right{
+    width:50%;
+    background:#f5f5f5;
+    }
+    
+    #dragBar{
+    width:5px;
+    background:#aaa;
+    cursor:col-resize;
+    }
+    
+    .editable{
+    border:1px dashed #ccc;
+    padding:15px;
+    min-height:300px;
+    background:white;
+    }
+    
+    .question-section{
+    background:white;
+    padding:15px;
+    margin-bottom:20px;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .question-card{
+        background:white;
+        padding:25px;
+        margin-bottom:20px;
+        border-radius:10px;
+        box-shadow:0 3px 12px rgba(0,0,0,0.08);
+      }
+      
+      #questionBox{
+        font-family: Arial, sans-serif;
+      }
+      
+      #questionBox p{
+        margin:10px 0;
+      }
+
+      .header{
+        background:#2e7d32;
+        color:white;
+        padding:15px 25px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        position:relative;
+        }
+        
+        .timer-center{
+        position:absolute;
+        left:50%;
+        transform:translateX(-50%);
+        font-size:22px;
+        font-weight:bold;
+        }
+
+        .passage-tabs{
+display:flex;
+gap:10px;
+margin:15px 0;
+}
+
+.tab{
+padding:8px 15px;
+border:none;
+background:#ddd;
+cursor:pointer;
+border-radius:6px;
+}
+
+.tab.active{
+background:#2e7d32;
+color:white;
+}
+
+.passage-content{
+border:1px dashed #ccc;
+padding:15px;
+min-height:300px;
+display:none;
+background:white;
+}
+
+.passage-content.active{
+display:block;
+}
